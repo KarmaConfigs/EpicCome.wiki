@@ -4,7 +4,7 @@
 
 ### How to use/configure
 
-`Config section`
+`Config section
 
 Title: Will enable users titles on join
 
@@ -62,8 +62,7 @@ Permissions:
   Vip: Vip permission
   Staff: Staff permission
   Op: Op permission (avoid getting kicked if you have OP and OpProtect is enabled)
-  OpWarn: Op warn permission (The permission to see the message if a player with OP joins and OpProtect is disabled)
-`
+  OpWarn: Op warn permission (The permission to see the message if a player with OP joins and OpProtect is disabled)`
 `Messages section
 
 reload: Not in use, for now
@@ -113,5 +112,4 @@ OpProtectionOffWarning: Warning message when a players has OP but doesn't have O
 DragonBarMessage: Message shown on Ender Dragon boss bar (When a player with Explosion permission joins)
 Due 1.8 low compatibility with BossBars, this can't be disabled, but boss bar will be shown only to near
 players
-(Placeholders: {player} / {online} / {max} ) 
-`
+(Placeholders: {player} / {online} / {max} )`
