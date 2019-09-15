@@ -4,7 +4,7 @@
 
 ### How to use/configure
 
-`Config section
+`Config section`
 
 Title: Will enable users titles on join
 
