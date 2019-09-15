@@ -63,19 +63,11 @@ Permissions:
   Staff: Staff permission
   Op: Op permission (avoid getting kicked if you have OP and OpProtect is enabled)
   OpWarn: Op warn permission (The permission to see the message if a player with OP joins and OpProtect is disabled)
-
-
-
-
-
-
-
-
-
-
-
-
-
+***
+***
+***
+***
+***
 ### Messages section
 
 reload: Not in use, for now
