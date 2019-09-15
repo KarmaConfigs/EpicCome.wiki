@@ -100,17 +100,17 @@ Separator: Separator line shown on Motd message if enabled
 Example: ![](https://i.imgur.com/ksXEBRM.jpg)
 
 MotdMessage: Motd message, USE THIS FORMAT: 
-- "&aMessage"
-- "&bMessage 2"
-- "&bMessage 3"
+-- "&aMessage"
+-- "&bMessage 2"
+-- "&bMessage 3"
 (Placeholders: {player} / {server} / {online} / {max} )
 
 NewsTitle: News title shown on Motd (If motd is enabled and News is not blank)
 
 News: News message, leave blank to disable (News: ""), USE THIS FORMAT: 
-- "&aNews"
-- "&bNews2"
-- "&bNews3"
+-- "&aNews"
+-- "&bNews2"
+-- "&bNews3"
 
 Kick: Kick message if OpProtect is enabled and player joins without Op permission
 
