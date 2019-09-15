@@ -52,7 +52,7 @@ UseVipPermAsExplosion: This will use Vip permission as explosion permission
 
 UseStaffPermAsExplosion: This will use Staff permission as explosion permission
 
-EnderDragonEffects: (Currently innactive [Always true]) Control dragon effect (Dragon effect means that the ender dragon death animation appears after player touches ground on JoinExplosion)
+EnderDragonEffects: Control dragon effect (Dragon effect means that the ender dragon death animation appears after player touches ground on JoinExplosion)
 
 Permissions:
   User: User permission
