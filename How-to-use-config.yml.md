@@ -70,7 +70,7 @@ FireWorkAmmount >> Set firework ammoun
 
 FireWorkDetonateAfter >> Detona fireworks after this time
 
-Permissions:
+### Permissions:
 - User: User permission
 - Lighting: Lighting permission
 - Explosion: Explosion permission
@@ -81,7 +81,7 @@ Permissions:
 - Staff: Staff permission
 - Op: Op permission
 - OpWarn: Warning message if OpProtect is disabled and player with OP joins permission
-  Commands:
+### Commands:
 -   ReloadFull: Reload command permission
 -   ReloadConfig: Reload config command permission
 -   ReloadMessages: Reload messages command permission
