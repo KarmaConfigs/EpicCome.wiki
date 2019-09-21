@@ -71,24 +71,24 @@ FireWorkAmmount >> Set firework ammoun
 FireWorkDetonateAfter >> Detona fireworks after this time
 
 Permissions:
-  User: User permission
-  Lighting: Lighting permission
-  Explosion: Explosion permission
-  Firework: Firework permission
-  DragonEffect: DragonEffect permission
-  Skin: Skin permission
-  Vip: Vip permission
-  Staff: Staff permission
-  Op: Op permission
-  OpWarn: Warning message if OpProtect is disabled and player with OP joins permission
+- User: User permission
+- Lighting: Lighting permission
+- Explosion: Explosion permission
+- Firework: Firework permission
+- DragonEffect: DragonEffect permission
+- Skin: Skin permission
+- Vip: Vip permission
+- Staff: Staff permission
+- Op: Op permission
+- OpWarn: Warning message if OpProtect is disabled and player with OP joins permission
   Commands:
-    ReloadFull: Reload command permission
-    ReloadConfig: Reload config command permission
-    ReloadMessages: Reload messages command permission
-    PageOfHelp: Help page permission
-    SetSpawn: SetSpawn command permission
-    DelSpawn: DelSpawn command permission
-    GoToSpawn: Spawn permission
-    SetSkin: SetSkin permission
+-   ReloadFull: Reload command permission
+-   ReloadConfig: Reload config command permission
+-   ReloadMessages: Reload messages command permission
+-   PageOfHelp: Help page permission
+-   SetSpawn: SetSpawn command permission
+-   DelSpawn: DelSpawn command permission
+-   GoToSpawn: Spawn permission
+-   SetSkin: SetSkin permission
 
 
