@@ -1,114 +1,94 @@
 ### Config.yml
 
-## Config.yml has Messages.yml inside it, so, config and messages are in the same file
+## Default config.yml:
 
-### How to use/configure
+## How does the config works
 
-### Config section
+SendCommandFeedback >> Choose if commands should send feedback
 
-Title: Will enable users titles on join
+AdminCommandFeedback >> Choose if reload commands should send feedback
 
-TitlePublic: Will make users titles public (shown to everyone on the server) on join
+JoinSpawn >> Choose if players should be teleported to spawn on join if its set
 
-VipTitlePublic: Will make vip titles public (shown to everyone on the server) on join
+Title >> Enable/Disable titles
 
-StaffTitlePublic: Will make staff titles public (shown to everyone on the server) on join
+TitlePublic >> Choose if users title should be sent to everyone or only to the player
 
-CustomJoin: Enable the custom join message
+VipTitlePublic >> Choose if vip titles should be sent to everyone or only to the player
 
-CustomLeave: Enable the custom leave message
+StaffTitlePublic >> Choose if staff titles should be sent to everyone or only to the player
 
-FixSkins: This will fix the skins on offline-mode servers
+CustomJoin >> Enable/Disable custom join message
 
-EnableSkinsPerms: If enabled, players will need Skin permission to fix their skin
+CustomLeave >> Enable/Disable custom leave message
 
-HumanVerify: Enable human verification (Kicks player on first-join)
+FixSkins >> Restore player skin on join if he has
 
-Motd: Enable MOTD on join
+EnableSkinsPerms >> Enable/Disable permissions for FixSkins
 
-OpProtect: (Since I decided to make a join plugin) I tought that would be a good idea to insert "security join related options" to the plugin, this will check if the player has OP but doesn't have Op permission
+DefaultSkin >> Default skin for players with EnableSkinsPerms but doesn't have skin
 
-IpProtect: Will check if the "common-ip" is the same that the actual player's Ip, so it's a way to "stop" VPN, but may don't work correctly due sometimes, the players IP changes automatically
+Motd >> Enable/Disable on-join motd
 
-IpPunishType: There're 2 punishment types for IpProtect, kick (Will kick the player and change his common-ip), and ban (Will ban the player and change his common-ip, to avoid getting banned 2 times if he gets unbanned)
+OpProtect >> Enable/Disable auto-kick op without OP permission
 
-JoinLighting: Summon a lighting on join
+HumanVerify >> Enable/Disable human verification on first-join
 
-ForceLighting: Force lighting to specific group (User, Vip, Staff) Will only work if JoinLighting is disabled
+IpProtect >> Enable/Disable IP protection (Checks if player Ip is the same as common IP)
 
-UsePlayerPermAsLighting: This will use player permission as lighting permission
+IpPunishType >> Choose punishment for IpProtect (If player joins with different IP from common IP)
 
-UseVipPermAsLighting: This will use Vip permission as lighting permission
+JoinLighting >> Enable/Disable a lighting on join
 
-UseStaffPermAsLighting: This will use Staff permission as lighting permission
+ForceLighting >> Force lighting effect even if JoinLighting is disabled ( Only will work if JoinLighting is disabled )
 
-JoinExplosion: Enable explosion on join (Player will spawn over 10 blocks and a explosion will appear when he touches ground)
+UsePlayerPermAsLighting >> Use user permission as lighting permission
 
-ForceExplosion: Force explosion to specific group (User, Vip, Staff) Will only work if JoinLighting is disabled
+UseVipPermAsLighting >> Use vip permission as lighting permission
 
-UsePlayerPermAsExplosion: This will use player permission as explosion permission
+UseStaffPermAsLighting >> Use staff permission as lighting permission
 
-UseVipPermAsExplosion: This will use Vip permission as explosion permission
+JoinExplosion >> Summon explosion on join
 
-UseStaffPermAsExplosion: This will use Staff permission as explosion permission
+ForceExplosion >> Force explosion effect even if Join Explosion is disabled ( Only will work if JoinExplosion is disabled )
 
-EnderDragonEffects: Control dragon effect (Dragon effect means that the ender dragon death animation appears after player touches ground on JoinExplosion)
+UsePlayerPermAsExplosion >> Use user permsision as explosion permission
+
+UseVipPermAsExplosion: Use vip permission as explosion permission
+
+UseStaffPermAsExplosion: Use staff permission as explosion permission
+
+EnderDragonEffects >> Enable/Disable ender dragon effect
+
+FireWorks >> Enable/Disable firework on join
+
+FireWorksTrail >> Enable/Disable firework trail
+
+FireWorksPower >> Set firework power
+
+FireWorkAmmount >> Set firework ammoun
+
+FireWorkDetonateAfter >> Detona fireworks after this time
 
 Permissions:
   User: User permission
   Lighting: Lighting permission
   Explosion: Explosion permission
-  Skin: Skin fix permission (Only work if "UseSkinPermission" is enabled)
+  Firework: Firework permission
+  DragonEffect: DragonEffect permission
+  Skin: Skin permission
   Vip: Vip permission
   Staff: Staff permission
-  Op: Op permission (avoid getting kicked if you have OP and OpProtect is enabled)
-  OpWarn: Op warn permission (The permission to see the message if a player with OP joins and OpProtect is disabled)
-***
-***
-***
-***
-***
-### Messages section
+  Op: Op permission
+  OpWarn: Warning message if OpProtect is disabled and player with OP joins permission
+  Commands:
+    ReloadFull: Reload command permission
+    ReloadConfig: Reload config command permission
+    ReloadMessages: Reload messages command permission
+    PageOfHelp: Help page permission
+    SetSpawn: SetSpawn command permission
+    DelSpawn: DelSpawn command permission
+    GoToSpawn: Spawn permission
+    SetSkin: SetSkin permission
 
-reload: Not in use, for now
 
-TitleMessage: Players title
-Subtitle: Players subtitle
-(Placeholders: {player} / {server} / {online} / {max} )
-
-VipTitle: Vips title
-VipSubtitle: Vips subtitle
-(Placeholders: {vip} )
-
-StaffTitle: Staffs title
-StaffSubtitle: Staffs subtitle
-(Placeholders: {staff} )
-
-Join: Join message
-Leave: Leave message 
-(Placeholders: {player} )
-
-Separator: Separator line shown on Motd message if enabled
-Example: ![](https://i.imgur.com/ksXEBRM.jpg)
-
-MotdMessage: Motd message
-(Placeholders: {player} / {server} / {online} / {max} )
-
-NewsTitle: News title shown on Motd (If motd is enabled and News is not blank)
-
-News: News message, leave blank to disable (News: "")
-
-Kick: Kick message if OpProtect is enabled and player joins without Op permission
-
-IpPunish: Message sent to player when he joins with a different IP from common-ip
-(Placeholders: {newline} / {doubleline} )
-
-VerifyKick: Human verification kick message
-
-OpProtectionOffWarning: Warning message when a players has OP but doesn't have Op permission and OpProtect is disabled
-(Placeholders: {player} )
-
-DragonBarMessage: Message shown on Ender Dragon boss bar (When a player with Explosion permission joins)
-Due 1.8 low compatibility with BossBars, this can't be disabled, but boss bar will be shown only to near
-players
-(Placeholders: {player} / {online} / {max} )
